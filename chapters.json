@@ -1,0 +1,62 @@
+[
+  {
+    "file": "chapters/guide.md",
+    "title": "Reading map",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Computer Abstractions and Technology",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Instructions: Language of the Computer",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Arithmetic for Computers",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · The Processor",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Large and Fast: Exploiting Memory Hierarchy",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Parallel Processors from Client to Cloud",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/a.md",
+    "title": "A · The Basics of Logic Design",
+    "part": "Print appendix"
+  },
+  {
+    "file": "chapters/b.md",
+    "title": "B · Graphics and Computing GPUs",
+    "part": "Web appendices"
+  },
+  {
+    "file": "chapters/c.md",
+    "title": "C · Mapping Control to Hardware",
+    "part": "Web appendices"
+  },
+  {
+    "file": "chapters/d.md",
+    "title": "D · A Survey of RISC Architectures for Desktop, Server, and Embedded Computers",
+    "part": "Web appendices"
+  },
+  {
+    "file": "chapters/labs.md",
+    "title": "Paired Python and Rust labs",
+    "part": "Practice"
+  }
+]

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 272" aria-labelledby="title desc" role="img">
+<title id="title">Where architecture assumptions enter a performance explanation</title>
+<desc id="desc">An instruction contract shapes the program trace; a processor schedules the trace; the memory hierarchy serves data requests.</desc>
+<rect width="740" height="272" rx="16" fill="#eef6fa"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#153248">
+<text x="370" y="53" font-size="30" font-weight="700">One workload, three questions</text>
+<g fill="white" stroke="#5e899d" stroke-width="2"><rect x="24" y="92" width="206" height="110" rx="12"/><rect x="267" y="92" width="206" height="110" rx="12"/><rect x="510" y="92" width="206" height="110" rx="12"/></g>
+<g font-size="22" font-weight="700"><text x="127" y="139">ISA</text><text x="370" y="139">Processor</text><text x="613" y="139">Memory</text></g>
+<g font-size="16"><text x="127" y="168">What is executed?</text><text x="370" y="168">What overlaps?</text><text x="613" y="168">Where is the data?</text></g>
+<text x="370" y="242" font-size="17">Instruction correctness does not predict cycle count.</text>
+</g>
+<path d="M236 146h24m-9-7 9 7-9 7m228-7h24m-9-7 9 7-9 7" fill="none" stroke="#1b6578" stroke-width="3"/>
+</svg>
